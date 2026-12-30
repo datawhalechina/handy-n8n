@@ -1,3 +1,6 @@
+> [!WARNING]
+> 本项目已归档（Archived），内容已过时。不建议作为新知识学习，仅可作为历史资料参考。感谢作者曾经的辛勤付出。
+
 <div align='center'>
   <img src="./images/handy-n8n.svg" alt="alt text" width="100%">
   <h1>💻 handy-n8n 🤖</h1>
